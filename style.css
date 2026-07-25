@@ -1,0 +1,252 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(-45deg,#6dd5fa,#2980b9,#6a11cb,#2575fc);
+
+    background-size:400% 400%;
+
+    animation:bg 12s ease infinite;
+
+}
+
+@keyframes bg{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+.container{
+
+width:100%;
+display:flex;
+justify-content:center;
+
+}
+
+.weather-card{
+
+width:380px;
+
+padding:35px;
+
+background:rgba(255,255,255,0.15);
+
+backdrop-filter:blur(20px);
+
+border-radius:20px;
+
+box-shadow:0 15px 35px rgba(0,0,0,.3);
+
+text-align:center;
+
+color:white;
+
+}
+
+.weather-card h1{
+
+margin-bottom:25px;
+
+font-size:32px;
+
+}
+
+.search-box{
+
+display:flex;
+
+gap:10px;
+
+margin-bottom:30px;
+
+}
+
+.search-box input{
+
+flex:1;
+
+padding:13px;
+
+border:none;
+
+outline:none;
+
+border-radius:12px;
+
+font-size:16px;
+
+}
+
+.search-box button{
+
+padding:13px 20px;
+
+border:none;
+
+background:#ffffff;
+
+color:#2575fc;
+
+font-weight:bold;
+
+border-radius:12px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.search-box button:hover{
+
+transform:scale(1.05);
+
+background:#e5e5e5;
+
+}
+
+.weather-info{
+
+display:none;
+
+animation:fade .5s;
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+transform:translateY(15px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+.weather-info img{
+
+width:90px;
+
+margin:10px 0;
+
+}
+
+.weather-info h2{
+
+font-weight:500;
+
+}
+
+.weather-info h1{
+
+font-size:55px;
+
+margin:10px 0;
+
+}
+
+.weather-info h3{
+
+font-weight:400;
+
+margin-bottom:25px;
+
+}
+
+.details{
+
+display:flex;
+
+justify-content:space-between;
+
+gap:15px;
+
+}
+
+.box{
+
+flex:1;
+
+background:rgba(255,255,255,.18);
+
+padding:15px;
+
+border-radius:15px;
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+font-size:30px;
+
+}
+
+.box span{
+
+font-size:20px;
+
+font-weight:600;
+
+margin-top:10px;
+
+}
+
+.box small{
+
+margin-top:5px;
+
+font-size:14px;
+
+}
+
+@media(max-width:450px){
+
+.weather-card{
+
+width:95%;
+
+padding:25px;
+
+}
+
+.search-box{
+
+flex-direction:column;
+
+}
+
+}
